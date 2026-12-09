@@ -1,5 +1,3 @@
-
-
 // Game idea inspired by "Papers, Please" by Lucas Pope 
 // Theme: Crawford & Joler, "Calculating Empires", https://calculatingempires.net/
 // Font: https://fonts.google.com/
